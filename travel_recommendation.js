@@ -40,16 +40,30 @@ async function search(){
     resultsContainer.appendChild(resultsTitle);
 
     results.forEach(element => {
-        let resultDiv = document.createElement("div");
-        resultDiv.classList.add("result")
 
+        if (element.cities) {
+            element.cities.forEach(element => {
+                let resultDiv = document.createElement("div");
+                resultDiv.classList.add("result")
 
-        resultDiv.innerHTML = `
-                    <img class="img-result" src="${element.imageUrl}">
-                    <p class="title-result">${element.name}</p>
-                    <p class="desc-result">${element.description}</p>`
+                resultDiv.innerHTML = `
+                <img class="img-result" src="${element.imageUrl}">
+                <p class="title-result">${element.name}</p>
+                <p class="desc-result">${element.description}</p>`    
+
+                resultsContainer.appendChild(resultDiv);
+            });
+        } 
+        else {
+            let resultDiv = document.createElement("div");
+            resultDiv.classList.add("result")
+            resultDiv.innerHTML = `
+            <img class="img-result" src="${element.imageUrl}">
+            <p class="title-result">${element.name}</p>
+            <p class="desc-result">${element.description}</p>`
+            resultsContainer.appendChild(resultDiv);
+        }
         
-        resultsContainer.appendChild(resultDiv);
     });
 
     resultsContainer.style.display = "grid";
