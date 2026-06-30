@@ -1,0 +1,380 @@
+body, html {
+    margin: 0;
+    padding: 0;
+
+    background-image: url("1a0e4df85d844c839e3c65b369413639.webp");
+    background-size: cover;
+}   
+
+.navbar {
+    background-color: #0f2d3a;
+    color: white;
+
+    margin: 0;
+    padding: 0;
+    position: sticky;
+    min-height: fit-content;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    #navbar-logo {
+        width: 70px; 
+        margin-left: 10px;  margin-bottom: 10px; margin-top: 10px;
+    }   
+
+    .flex-container {
+    margin-left: 150px; margin-right: 150px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    }
+
+    .navbar-item-container {
+        margin-left: 30px; margin-right: 30px;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 20px;
+        text-align: center;
+        color: white;
+        text-decoration: none;
+    }
+
+    #search-box{
+        display: flex;
+        justify-content: center; 
+        align-items: center;
+        background-color: white;
+        height: 50px;
+        border-radius: 50px;
+        margin: 18px;
+
+        flex-direction: row;
+    }
+
+    #search-text {
+        border: 0;
+        background: none;
+        outline: none;
+        box-shadow: none;
+
+        width: 257px;
+        font-size: 16px;
+        margin: 0 5px;
+    }
+
+    #btn-search {
+        border: 0;
+        background-color: #15847d;
+        color: white;
+        height: 35px; width: 70px;
+        border-radius: 10px;
+        margin-left: 10px; 
+    }
+    
+    #btn-clear-search {
+        border: 0;
+        background-color: #15847d;
+        color: white;
+        height: 35px; width: 70px;
+        border-radius: 10px;
+        margin: 0 10px;
+        
+    }
+
+    #btn-book {
+        border: 0;
+        background-color: #15847d;
+        color: white;
+        height: 35px; width: 70px;
+        border-radius: 10px;
+    }
+    
+    #btn-search:hover, #btn-clear-search:hover, #btn-book:hover{
+        background-color: #116560;
+        cursor: pointer;
+    }
+}
+
+.main {
+
+    min-height: calc(100vh - 90px);
+    
+    display: flex;
+    flex-direction: row;
+
+    justify-content:flex-start;
+    align-items:center;
+
+    padding: 0 2%;
+
+    gap: 2%;
+
+    .main-container {
+        max-width: 600px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    #results-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+
+        
+        margin: 20px 50px;
+    }
+
+    #results-title {
+        grid-column: 1 / -1;
+
+        color: azure;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 40px;
+        font-weight: 600;
+        margin: 0;   
+    }
+
+    .result {
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        border-radius: 7px;
+        padding: 10px;
+        max-width: 300px;
+        gap: 5px;
+    }
+
+    .title-result {
+        font-size: 25px;
+        text-align: center;
+        margin: 0;
+    }
+
+    .desc-result {
+        text-align: center;
+        margin: 0;
+    }
+
+    .img-result {
+        width: 300px;
+    }
+
+    .img-social-netw {
+        width: 40px; 
+    }
+
+    #main-title {
+        color: azure;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 40px;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    #main-desc {
+        color: white;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: bold;
+        margin: 0;
+    }
+
+    #btn-book {
+        border: 0;
+        background-color: #15847d;
+        color: white;
+        height: 33px;
+        border-radius: 10px;
+    }
+    
+    #btn-book:hover{
+        background-color: #116560;
+        cursor: pointer;
+
+    }
+
+    .about-container {
+        display: flex;
+        flex-direction: column;
+        align-items:flex-start;
+        justify-content:space-evenly;
+        width: 80%;
+
+        min-height: calc(100vh - 150px);
+
+        align-self: flex-start;
+
+        gap: 20px;
+    }
+
+    #about-title {
+        color: azure;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 90px;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    #about-desc {
+        color: white;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: bold;
+        margin: 0;        
+    }
+
+    #info-container {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+    }
+
+    #info-title{
+        color: azure;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        width: 200px;
+        text-align: left;
+        font-size: 40px;
+        font-weight: 600;
+        margin: 0;
+        margin-right: 100px;
+    }
+
+    .contact-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-items: center;
+        width: 200px;
+        gap: 10px;
+        margin: 0 30px  ;
+
+        .contact-icon {
+            width: 50px;
+            margin: 0;
+        }
+
+        .contact-name {
+            color: white;
+            font-size: 20px;
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .contact-desc {
+            margin: 0;
+            text-align: center;
+            color: white;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        .contact-role {
+            display: block;
+            margin: 0;
+
+            text-align: center;
+            color: white;
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: bold;
+
+            background-color: #34dbcf;
+            padding: 10px;
+            border-radius: 20px;
+        }
+
+    }
+
+    #contact-title {
+        color: azure;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 70px;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    .contact-page-container {
+        display: flex;
+        flex-direction: column;
+        align-items:flex-start;
+        justify-content: center;
+        width: 80%;
+
+        min-height: calc(100vh - 150px);
+
+        align-self: flex-start;
+
+        gap: 20px;
+    }
+
+    .contact-page-form-container {
+        display: flex;
+        flex-direction: column;
+        align-items:flex-start;
+        justify-content: flex-start;
+        width: 80%;
+
+        min-height: calc(100vh - 150px);
+
+
+        gap: 20px;
+    }
+
+    #contact-form{
+        display: flex;
+        flex-direction: column;
+        align-self: flex-start;
+        justify-self: flex-start;
+
+        .contact-form-label {
+            color: white;
+        }
+
+        .input-contact {
+            color: white;
+            font-size: 20px;
+            
+            width: 600px;
+
+            border-radius: 5px;
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+
+            padding: 12px 15px;
+            
+            font-family: monospace;
+        }
+
+        .input-contact::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        #msg-form {
+            height: 200px;
+            resize: none;
+        }
+
+        #btn-form {
+            border-radius: 20px;
+            border: 0;
+            color: white;
+
+            background-color: #15847d;
+
+            height: 30px;
+       }
+    
+        #btn-form:hover{
+            background-color: #116560;
+            cursor: pointer;
+        }       
+    }
+
+}
