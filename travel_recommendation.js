@@ -17,8 +17,10 @@ async function fetchRecommendations() {
 }
 
 async function search(){
+    resultsContainer.innerHTML = "";
     const searchValue = document.getElementById("search-text").value.toLocaleLowerCase();
     const data = await fetchRecommendations();
+
 
     const results = data[searchValue];
     
@@ -52,6 +54,7 @@ async function search(){
                 <p class="desc-result">${element.description}</p>`    
 
                 resultsContainer.appendChild(resultDiv);
+                searchValue.value= "";
             });
         } 
         else {
@@ -62,6 +65,7 @@ async function search(){
             <p class="title-result">${element.name}</p>
             <p class="desc-result">${element.description}</p>`
             resultsContainer.appendChild(resultDiv);
+            searchValue.value= "";
         }
         
     });
